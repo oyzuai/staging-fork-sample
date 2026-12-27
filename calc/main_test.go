@@ -14,3 +14,9 @@ func TestSum(t *testing.T) {
 		t.Fatal("Sum accepted x")
 	}
 }
+
+func TestSumTrimsSpaces(t *testing.T) {
+	if got, err := Sum([]string{" 40 ", "\t+2\n"}); err != nil || got != 42 {
+		t.Fatalf("Sum with spaces = %d, %v; want 42", got, err)
+	}
+}

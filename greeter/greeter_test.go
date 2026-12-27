@@ -9,3 +9,11 @@ func TestHello(t *testing.T) {
 		}
 	}
 }
+
+func TestGoodbye(t *testing.T) {
+	for in, want := range map[string]string{"": "Goodbye, world!", " Ada ": "Goodbye, Ada!"} {
+		if got := Goodbye(in); got != want {
+			t.Errorf("Goodbye(%q) = %q, want %q", in, got, want)
+		}
+	}
+}

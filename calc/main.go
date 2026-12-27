@@ -1,5 +1,5 @@
 // Command calc adds the whole numbers it is given, with or without a
-// leading plus sign.
+// leading plus sign and spaces around them.
 package main
 
 import (
@@ -13,7 +13,7 @@ import (
 func Sum(args []string) (int, error) {
 	total := 0
 	for _, a := range args {
-		n, err := strconv.Atoi(strings.TrimPrefix(a, "+"))
+		n, err := strconv.Atoi(strings.TrimPrefix(strings.TrimSpace(a), "+"))
 		if err != nil {
 			return 0, fmt.Errorf("%q is not a whole number", a)
 		}

@@ -12,3 +12,6 @@ Pull requests from branches of this repository build right away.
 
 The lock uses the Go plugin 0.1.4. That needs a development build of oyzu
 newer than 0.4.0, so released oyzu 0.4.0 can't use this lock.
+greeter also says goodbye when asked.
+Run greeter with: go run ./greeter NAME
+calc takes numbers with a plus or minus sign.

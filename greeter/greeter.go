@@ -16,6 +16,15 @@ func Hello(name string) string {
 	return "Hello, " + name + "!"
 }
 
+// Goodbye says goodbye to name, or the world when name is empty.
+func Goodbye(name string) string {
+	name = strings.TrimSpace(name)
+	if name == "" {
+		name = "world"
+	}
+	return "Goodbye, " + name + "!"
+}
+
 func main() {
 	fmt.Println(Hello(strings.Join(os.Args[1:], " ")))
 }
