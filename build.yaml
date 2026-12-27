@@ -1,0 +1,8 @@
+# Two small targets for trying oyzu's commit checks on staging.
+builds:
+  greeter:
+    uses: go/app
+    path: greeter
+  calc:
+    uses: go/app
+    path: calc

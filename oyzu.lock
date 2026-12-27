@@ -1,0 +1,49 @@
+format = 1
+environment = []
+tool = []
+
+[[resolved_environment]]
+required_capabilities = []
+request_digest = "sha256:78c516cb9a50d498db150778412e7228057a52c049a020f1cb13f351afb878eb"
+roots = ["sha256:c3406b1d7f0682b5fd0bea5abd47b24cd20ddeefc3d538d940334f76f3157b5a"]
+
+[resolved_environment.requests]
+"oyzu:go" = "1.27.5"
+
+[resolved_environment.native_constraints]
+"oyzu:go" = ["go-minimum:>=1.27"]
+
+[resolution."sha256:c3406b1d7f0682b5fd0bea5abd47b24cd20ddeefc3d538d940334f76f3157b5a"]
+tool = "oyzu:go"
+version = "1.27.5"
+backend_digest = "sha256:b03a56044afc327f709f699dc5d62874624ff05cc426afed981d2bf679b93705"
+execution_platform = "linux/amd64/gnu"
+components = []
+
+[resolution."sha256:c3406b1d7f0682b5fd0bea5abd47b24cd20ddeefc3d538d940334f76f3157b5a".inputs.archive]
+url = "https://dl.google.com/go/go1.27.5.linux-amd64.tar.gz"
+digest = "sha256:174b28eaedab04ef98bf14ee72d24122d14f66fcde618c76028b61d9f88fff91"
+
+[resolution."sha256:c3406b1d7f0682b5fd0bea5abd47b24cd20ddeefc3d538d940334f76f3157b5a".evidence]
+strength = "digest-only"
+mechanism = "legacy-index-digest"
+
+[[plugin]]
+reference = "go/app"
+profile = "app"
+package = "oyzu/go"
+major = 0
+version = "0.1.4"
+release = "sha256:9333a0ba722b227d359ba45e5f4871b4b2db04bf75933ef64633f3ab7aaf3c9a"
+
+[[plugin.payloads]]
+os = "linux"
+arch = "amd64"
+abi = "musl"
+digest = "sha256:e2b08c0428ff55e4a41e2b9be8398a01e73c93a5dbccb92cbb69c9ae024e241f"
+
+[[plugin.payloads]]
+os = "windows"
+arch = "amd64"
+abi = "msvc"
+digest = "sha256:4fa13db6df9e5a02c6609813bfdf5bb91613943101c2075d5c98b6a11e9fc7ef"

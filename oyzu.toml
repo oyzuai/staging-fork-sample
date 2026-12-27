@@ -1,0 +1,4 @@
+# Tools for the staging fork sample. Two Go modules, each a build target with
+# build, test, lint and format steps.
+[tools]
+go = "1.27.5"
